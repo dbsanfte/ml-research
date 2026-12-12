@@ -223,3 +223,11 @@ import MLResearch.PlannerHeterogeneousTopologyAndContention
 import MLResearch.PlannerSkewedOverlayAndMTPCost
 import MLResearch.PlannerNoiseRobustSelectionAndDominance
 import MLResearch.PlannerP2PAccessAndSwitchRouting
+
+-- OpenAI Dec 11, 2026 math-to-QFN kernel transfer wave (Tracks 89–91):
+-- ERH §19 Lemma a:factor cumulative log-decay potential 16×16 tile skipping & 1-step Atkinson/Schur bounds for QFN C=64 chunk-WY prefill;
+-- Arithmetic-tensor two-error centered-modulo + sparse INT4 quotient GEMV (Y = Z + 2^q G + E) on QFN superchannels without FP16 outlier weight columns;
+-- Adelic §E.3b/§E.8 (Paeth/Hao-Shi) bijective 3-shear integer-lifting RoPE & Smith guard-bit bounds for zero-drift relocatable quantized KV caches
+import MLResearch.QFNDecayPotentialChunkWYTileSkip
+import MLResearch.QFNModuloSparseQuotientINT4GEMV
+import MLResearch.QFNBijectiveLiftingRoPEQuantKV
