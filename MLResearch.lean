@@ -211,3 +211,15 @@ import MLResearch.QFNZeroULPFusedPeerPushAndSingleSyncShadow
 import MLResearch.QFNZeroULPAsyncSSDPipeAndEVICT
 import MLResearch.QFNZeroULPTieredOverlayPrefetchVsFiddler
 import MLResearch.QFNZeroULPLosslessEntropyWeightDecode
+
+-- Automatic orchestration planner & topology cost-model formalization wave anchored in qfn-megakernels@ff587b6073 (Tracks 84–88):
+-- full rooted PCIe bridge-tree multi-commodity cut & collective crossing bounds (equal-speed shared uplinks, dual-switch bisection, mixed-vendor host staging);
+-- heterogeneous K-stage PP optimal partitioning (serial decode + pipelinedPrefillSeconds), full-duplex D2H||H2D striping & shared NUMA DDR contention;
+-- skew-calibrated MoE ExpertOverlay hit-rate / strategy-inversion bounds, LPT apportioned barriers & MTP acceptance-adjusted decode cost;
+-- noise-robust permutation-invariant frontier selection (F_delta / F_int), intransitivity of naive pairwise eps-tie-breaks & multi-workload Pareto pruning;
+-- 3-regime P2P-aware multi-switch routing (intra-switch P2P vs bottlenecked cross-switch P2P vs ACS/non-P2P host-bounce detour & 1-hop intra-switch relays)
+import MLResearch.PlannerPCIeFabricCutModel
+import MLResearch.PlannerHeterogeneousTopologyAndContention
+import MLResearch.PlannerSkewedOverlayAndMTPCost
+import MLResearch.PlannerNoiseRobustSelectionAndDominance
+import MLResearch.PlannerP2PAccessAndSwitchRouting

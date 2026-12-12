@@ -3,7 +3,7 @@
 ## Subagent Dispatch Policy
 
 - **Coordinate here:** Plan, coordinate, and synthesize investigations directly in this Antigravity session.
-- **Dispatch via Codex CLI only:** For implementation and research tasks, dispatch exclusively to **GPT-6.2-Astra** (`gpt-6.2-astra`) subagents via the `codex` CLI (e.g. `codex exec -m gpt-6.2-astra ...` from `/home/dbsanfte/ml-research`).
+- **Dispatch via Codex CLI only:** For implementation and research tasks, dispatch exclusively to **GPT-6.3-Astra** (`gpt-6.3-astra`) subagents via the `codex` CLI (`0.177.3+`, e.g. `codex exec -m gpt-6.3-astra ...` from `/home/dbsanfte/ml-research`).
 - **Never launch native Antigravity subagents:** Do not call `invoke_subagent`, `define_subagent`, `run_workflow`, or `swarm` in this repository.
 
 ## Verification Standard
